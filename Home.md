@@ -1,1 +1,1 @@
-Welcome to the books-api wiki!
+Welcome to the Books API wiki!
